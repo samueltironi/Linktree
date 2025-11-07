@@ -1,0 +1,65 @@
+.titulo {
+        font-family: "League Spartan", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: weight;
+        font-style: normal;
+        color: rgb(255, 255, 255);
+}
+.container {
+    max-width: 400px;
+    background-color: rgb(145, 95, 2);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px gray;
+}
+body {
+    /* background: linear-gradient(135deg, #4facfe, #00f2fe); */
+    background-image: url('https://wallpapers.com/images/hd/restaurant-background-ua09rq3u85yphzt4.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #fff;
+    text-align: center;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.perfil {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 3px solid #fff;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.links a {
+    display: block;
+    background: #fff;
+    color: #333;
+    text-decoration: none;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.links a i {
+    margin-right: 8px;
+}
+
+.links a:hover {
+    background: #912d2d;
+    color: #fff;
+    transform: scale(1.05);
+}
